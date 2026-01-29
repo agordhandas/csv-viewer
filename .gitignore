@@ -1,0 +1,26 @@
+# Build artifacts
+.build/
+.swiftpm/
+*.xcodeproj
+xcuserdata/
+DerivedData/
+
+# App bundle (built artifact)
+*.app
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+*.xcworkspace
+.idea/
+*.swp
+*~
+
+# Test output
+.coverage/
+
+# Sample files
+sample.csv
